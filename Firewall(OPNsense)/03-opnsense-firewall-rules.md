@@ -27,5 +27,4 @@ OPNsense enforces an **Implicit Deny** policy on all newly created VLAN interfac
 
 <img width="539" height="558" alt="kuva" src="https://github.com/user-attachments/assets/b0cb6614-c257-4bbd-bea3-599184ab481a" />
 
-<img width="1039" height="398" alt="kuva" src="https://github.com/user-attachments/assets/b80bb5ea-623f-4fef-ae2e-d190c4d58128" />
-
+<img width="1279" height="641" alt="kuva" src="https://github.com/user-attachments/assets/2f29add6-82c3-4eea-bffe-dc170e5f1bf0" />
