@@ -23,7 +23,7 @@ The installation process included:
     Creating a new virtual machine in Proxmox.
     Attaching the Ubuntu Server installation ISO.
     Configuring virtual machine hardware resources.
-    Configuring network connectivity.
+    Configuring network connectivity to a SOC VLAN which is VLAN tag 20
     Installing Ubuntu Server.
 
 ## 4. Ubuntu Server Installation
